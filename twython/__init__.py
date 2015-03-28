@@ -18,6 +18,7 @@ cause any overall problems.
 Questions, comments? ryan@venodesigns.net
 """
 
+import utils.session
 __author__ = 'Ryan McGrath <ryan@venodesigns.net>'
 __version__ = '3.2.0'
 
