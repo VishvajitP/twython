@@ -41,3 +41,5 @@ docs/_build
 test.py
 
 .venv
+config.bat
+node_modules
